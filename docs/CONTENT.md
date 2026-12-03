@@ -10,3 +10,11 @@
 | 축제 이름 향림대동제 | 공개 보도 「국립순천대, 6월 1~2일 향림대동제 개최」 https://brunch.co.kr/@angum4/17243 |
 | 정문 위치, 버스 정류장 이름, 향지연, 대운동장 | OpenStreetMap (barrier=gate 노드, bus_stop "순천대학교", bathing_place "향지연", stadium "대운동장") |
 | 1935년 기부 부지에 순천공립농업학교, 1982년 4년제 10개 학과, 1991년 종합대학교, 박물관 1987년, 70주년기념관 433석, 국제문화컨벤션관 2015년 4월, 2009년 독수리 엠블럼, 2023년 글로컬대학 선정 | https://ko.wikipedia.org/wiki/국립순천대학교 (2026-12-03 확인) |
+
+## 학교 상식 추가 출처 (2026-12-03)
+
+| 내용 | 출처 |
+| --- | --- |
+| 박물관 약 7,400점과 고고실(백제, 신라 유물), 도서관 캠퍼스 중앙 약 80만 권, 방송국 1965년 | 한국어 위키백과 「국립순천대학교」 https://ko.wikipedia.org/wiki/국립순천대학교 |
+| 교훈 Veritas, Creatio, 학교 색 파랑 | 영어 위키백과 「Sunchon National University」 https://en.wikipedia.org/wiki/Sunchon_National_University |
+| 2025년 3월 애니메이션 문화콘텐츠 순천캠퍼스(원도심 중앙시장 근처) | 서울신문 2025-03-14 https://m.go.seoul.co.kr/news/2025/03/14/20250314500065 |
