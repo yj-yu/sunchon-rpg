@@ -86,10 +86,13 @@ def kind(name, tags):
         if re.search(rx, name or '', re.I): return k
     return 'lecture'
 REF = re.compile(r'\s*\(?\s*([NEWS]\d+(?:-\d+)?)\s*\)?\s*$')
+LEAD = re.compile(r'^\s*([A-Z]\d+(?:-\d+)?)\s+')
 def split_name(tags):
     n = tags.get('name') or ''; d = tags.get('ref')
     m = REF.search(n)
     if m: d = d or m.group(1); n = n[:m.start()].strip()
+    m = LEAD.match(n)  # 앞에 붙은 건물 번호(순천대 "A1 대학본부")
+    if m and m.end() < len(n): d = d or m.group(1); n = n[m.end():].strip()
     return n, d
 
 bs = []

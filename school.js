@@ -1,5 +1,5 @@
 /* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
-   지금 campus.json 과 start 는 공용 뼈대(경북대 지도)를 임시로 쓴다. 실제 캠퍼스 지도를 맞출 때 start, yaw, quests 를 함께 바꾼다. */
+   start 는 중앙로 정문을 막 들어선 자리, yaw 는 대학본부 쪽(서쪽)을 본다. 좌표는 tools/site.json origin 기준 미터. */
 window.SCHOOL = {
  "id": "sunchon",
  "short": [
@@ -15,10 +15,10 @@ window.SCHOOL = {
   "Suncheon campus"
  ],
  "start": [
-  320,
-  581
+  338,
+  12
  ],
- "yaw": -2.567,
+ "yaw": -1.571,
  "titles": [
   [
    1,
@@ -68,14 +68,44 @@ window.SCHOOL = {
  ],
  "quests": [
   {
-   "id": "lib",
+   "id": "history",
    "t": [
-    "도서관 찾아가기",
-    "Visit the library"
+    "학교 역사 찾아가기(박물관, 70주년기념관)",
+    "Find the school's history (Museum, 70th Anniversary Hall)"
    ],
-   "kind": "library",
-   "goal": 1,
-   "xp": 50
+   "rx": "박물관|70주년기념관",
+   "goal": 2,
+   "xp": 80
+  },
+  {
+   "id": "eng",
+   "t": [
+    "공과대학 세 동 둘러보기",
+    "Tour the three engineering buildings"
+   ],
+   "rx": "공과대학",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "edu",
+   "t": [
+    "사범대학 세 동 둘러보기",
+    "Tour the three College of Education buildings"
+   ],
+   "rx": "사범대학",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "bio",
+   "t": [
+    "생명산업과학대학과 온실 들르기",
+    "Visit the Life and Industry Science buildings and greenhouse"
+   ],
+   "rx": "생명산업과학대학|친환경농업센터",
+   "goal": 3,
+   "xp": 100
   },
   {
    "id": "lab",
@@ -88,20 +118,10 @@ window.SCHOOL = {
    "xp": 100
   },
   {
-   "id": "food",
-   "t": [
-    "식당과 카페 두 곳 찾기",
-    "Find two places to eat"
-   ],
-   "kind": "food",
-   "goal": 2,
-   "xp": 60
-  },
-  {
    "id": "club",
    "t": [
-    "학생회관이나 체육관 들르기",
-    "Drop by the student center or gym"
+    "학생회관 들르기",
+    "Drop by the Student Center"
    ],
    "kind": "club",
    "goal": 1,
@@ -110,15 +130,15 @@ window.SCHOOL = {
   {
    "id": "dorm",
    "t": [
-    "생활관 세 곳 둘러보기",
-    "Tour three dorms"
+    "생활관 네 곳 둘러보기",
+    "Tour four dorm halls"
    ],
    "kind": "dorm",
-   "goal": 3,
+   "goal": 4,
    "xp": 80
   }
  ],
- "testBuilding": "본관"
+ "testBuilding": "대학본부"
 };
 document.documentElement.style.setProperty("--c1", "#00539b");
 document.documentElement.style.setProperty("--c2", "#4caf50");

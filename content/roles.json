@@ -1,34 +1,33 @@
 {
- "note": "공용 뼈대 역할. 실제 캠퍼스 지도를 맞출 때 학교 명소와 건물 이름으로 바꾼다. 실존 인물 이름 금지.",
+ "note": "순천캠퍼스 명소와 역할 길. 좌표는 tools/site.json origin 기준 미터. 실존 인물 이름 금지.",
  "spots": [
   {
    "id": "gate",
    "n": "정문",
    "r": 24,
-   "d": "학교로 들어서는 첫 문. 여기서부터 캠퍼스 여행이 시작된다.",
+   "d": "중앙로에서 학교로 들어서는 문. 여기서부터 캠퍼스 여행이 시작된다.",
    "en": {
     "n": "Main Gate",
-    "d": "The first gate into school. The campus trip starts here."
+    "d": "The gate off Jungang-ro. The campus trip starts here."
    },
    "c": [
-    324,
-    588
+    352,
+    18
    ]
   },
   {
    "id": "pond",
-   "n": "캠퍼스 연못",
+   "n": "향지연",
    "r": 28,
-   "d": "캠퍼스 한가운데 물가. 벤치는 늘 누군가 차지하고 있다.",
+   "d": "캠퍼스 한가운데 연못. 벤치는 늘 누군가 차지하고 있다.",
    "en": {
-    "n": "Campus Pond",
-    "d": "Water in the middle of campus. Someone always has the benches."
+    "n": "Hyangjiyeon Pond",
+    "d": "The pond in the middle of campus. Someone always has the benches."
    },
    "c": [
-    150,
-    -60
-   ],
-   "area": "일청담"
+    116,
+    -18
+   ]
   },
   {
    "id": "field",
@@ -40,25 +39,27 @@
     "d": "On sports day, department flags line up along this field."
    },
    "c": [
-    0,
-    0
+    193,
+    53
    ],
-   "area": "대운동장 (Main Playground)"
+   "area": "대운동장"
   },
   {
    "id": "park",
-   "n": "잔디 광장",
-   "r": 30,
-   "d": "잔디밭과 나무 그늘. 점심 먹고 잠깐 눕기 좋은 곳.",
+   "n": "학생회관 앞",
+   "r": 26,
+   "d": "수업 사이에 사람들이 모이는 곳. 학생식당 냄새가 여기까지 난다.",
    "en": {
-    "n": "The Lawn",
-    "d": "Lawn and shade trees. A good place for a short lie-down after lunch."
+    "n": "Outside the Student Center",
+    "d": "Where people gather between classes. You can smell the cafeteria from here."
    },
    "c": [
-    0,
-    0
+    -30,
+    -35
    ],
-   "area": "KNU 센트럴파크"
+   "near": "학생회관",
+   "dx": 18,
+   "dz": 28
   }
  ],
  "roles": [
@@ -84,29 +85,38 @@
      }
     },
     {
-     "b": "본관",
-     "t": "본관에서 학생증 받기(E)",
+     "b": "대학본부",
+     "t": "대학본부에서 학생증 받기(E)",
      "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
      "en": {
-      "t": "Pick up your student ID at the main building (E)",
+      "t": "Pick up your student ID at University HQ (E)",
       "say": "The line is long. The staff check each photo with a smile."
      }
     },
     {
+     "b": "학생회관",
+     "t": "학생회관에서 첫 학식(E)",
+     "say": "메뉴판 앞에서 한참 고민하다 결국 옆 사람이 고른 걸 따라 고른다.",
+     "en": {
+      "t": "First cafeteria lunch at the Student Center (E)",
+      "say": "You stare at the menu for ages, then pick whatever the person ahead of you got."
+     }
+    },
+    {
      "spot": "pond",
-     "t": "캠퍼스 연못에서 잠깐 쉬기",
+     "t": "향지연에서 잠깐 쉬기",
      "say": "벤치에 앉아 받은 동아리 전단을 한 장씩 넘겨 본다.",
      "en": {
-      "t": "Take a break at the campus pond",
+      "t": "Take a break at Hyangjiyeon Pond",
       "say": "On a bench you flip through the club flyers you collected."
      }
     },
     {
      "spot": "park",
-     "t": "잔디 광장에서 동기 만나기",
+     "t": "학생회관 앞에서 동기 만나기",
      "say": "처음 보는 얼굴인데 같은 수업을 듣는다. 이름을 주고받는다.",
      "en": {
-      "t": "Meet classmates on the lawn",
+      "t": "Meet classmates outside the Student Center",
       "say": "New faces, same classes. You trade names."
      }
     }
@@ -116,12 +126,12 @@
    "id": "grad",
    "icon": "🔬",
    "n": "대학원생",
-   "d": "논문 마감 주간. 연구실과 도서관 사이를 오간다.",
+   "d": "논문 마감 주간. 연구실과 실험실습관 사이를 오간다.",
    "color": "#5b3f8c",
    "xp": 160,
    "en": {
     "n": "Grad Student",
-    "d": "Thesis deadline week. Back and forth between lab and library."
+    "d": "Thesis deadline week. Back and forth between the lab and the shared lab building."
    },
    "steps": [
     {
@@ -134,20 +144,38 @@
      }
     },
     {
-     "b": "본관",
-     "t": "본관에서 연구비 서류 내기(E)",
+     "b": "공동실험실습관",
+     "t": "공동실험실습관에서 장비 예약(E)",
+     "say": "분석 장비 예약표가 빼곡하다. 관리 선생님이 빈 시간 하나를 찾아 준다.",
+     "en": {
+      "t": "Book equipment at the Joint Research Lab Building (E)",
+      "say": "The instrument schedule is packed. The lab manager finds you one open slot."
+     }
+    },
+    {
+     "b": "생명산업과학대학 온실",
+     "t": "온실에서 시료 확인(E)",
+     "say": "어제 심은 모종이 제법 고개를 들었다. 사진부터 찍어 둔다.",
+     "en": {
+      "t": "Check samples in the greenhouse (E)",
+      "say": "The seedlings you planted yesterday are standing up. Photos first."
+     }
+    },
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 연구비 서류 내기(E)",
      "say": "서류 한 장에 도장 세 개. 담당 선생님이 빠진 칸을 짚어 준다.",
      "en": {
-      "t": "Hand in grant paperwork at the main building (E)",
+      "t": "Hand in grant paperwork at University HQ (E)",
       "say": "Three stamps on one form. The officer points out the blank you missed."
      }
     },
     {
-     "spot": "park",
-     "t": "잔디 광장에서 머리 식히기",
+     "spot": "pond",
+     "t": "향지연에서 머리 식히기",
      "say": "바람을 쐬니 막혔던 문제의 실마리가 하나 떠오른다.",
      "en": {
-      "t": "Clear your head on the lawn",
+      "t": "Clear your head by Hyangjiyeon Pond",
       "say": "Some fresh air, and a lead on the stuck problem comes to you."
      }
     }
@@ -166,11 +194,11 @@
    },
    "steps": [
     {
-     "b": "본관",
-     "t": "본관에서 행사 준비 회의(E)",
+     "b": "대학본부",
+     "t": "대학본부에서 행사 준비 회의(E)",
      "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
      "en": {
-      "t": "Event prep meeting at the main building (E)",
+      "t": "Event prep meeting at University HQ (E)",
       "say": "Seating, signs, even a rain plan. The minutes are on page three."
      }
     },
@@ -217,11 +245,11 @@
     },
     {
      "spot": "pond",
-     "t": "캠퍼스 연못 한 바퀴",
+     "t": "향지연 한 바퀴",
      "say": "물가에 비친 가로등 불빛이 흔들린다.",
      "en": {
-      "t": "One lap of the campus pond",
-      "say": "Streetlights shimmer on the water."
+      "t": "A lap around Hyangjiyeon Pond",
+      "say": "Streetlight reflections ripple on the water."
      }
     },
     {
