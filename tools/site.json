@@ -1,0 +1,166 @@
+{
+ "school": "국립순천대학교",
+ "school_en": "Sunchon National University",
+ "name": "국립순천대학교 순천캠퍼스",
+ "name_en": "Sunchon National University, Suncheon campus",
+ "origin": [
+  127.4803,
+  34.9683
+ ],
+ "bbox": [
+  127.4725,
+  34.9625,
+  127.488,
+  34.974
+ ],
+ "tiles": [
+  3,
+  3
+ ],
+ "campus_relation": null,
+ "campus_way": 366373736,
+ "kinds": [
+  [
+   "dorm",
+   "생활관|기숙사|학사|BTL|dormitory"
+  ],
+  [
+   "food",
+   "식당|카페|cafeteria|restaurant|cafe|복지관"
+  ],
+  [
+   "library",
+   "도서관|library"
+  ],
+  [
+   "club",
+   "학생회관|체육관|강당|문화관|스포츠|gym"
+  ],
+  [
+   "admin",
+   "본부|본관|행정|admin"
+  ],
+  [
+   "lab",
+   "연구|실험|센터|온실|institute|lab"
+  ]
+ ],
+ "overrides": {
+  "향림관": {
+   "k": "dorm",
+   "en": "Hyangnim Hall (dorm)"
+  },
+  "진리관": {
+   "k": "dorm",
+   "en": "Jilli Hall (dorm)"
+  },
+  "창조관": {
+   "k": "dorm",
+   "en": "Changjo Hall (dorm)"
+  },
+  "인재관": {
+   "k": "dorm",
+   "en": "Injae Hall (dorm)"
+  },
+  "청운관": {
+   "k": "dorm",
+   "en": "Cheongun Hall (dorm)"
+  },
+  "우정원": {
+   "k": "dorm",
+   "en": "Ujeong Hall (dorm)"
+  },
+  "대학본부": {
+   "en": "University Headquarters"
+  },
+  "약학대학": {
+   "en": "College of Pharmacy"
+  },
+  "정보전산원": {
+   "en": "Information and Computing Center"
+  },
+  "공과대학 1호관": {
+   "en": "Engineering Building 1"
+  },
+  "공과대학 2호관": {
+   "en": "Engineering Building 2"
+  },
+  "공과대학 3호관": {
+   "en": "Engineering Building 3"
+  },
+  "기숙사부속동": {
+   "en": "Dormitory Annex"
+  },
+  "사회과학관": {
+   "en": "Social Sciences Building"
+  },
+  "미래창조관": {
+   "en": "Future Creation Hall"
+  },
+  "학생생활관 관리동": {
+   "en": "Dormitory Office"
+  },
+  "학생회관": {
+   "en": "Student Center",
+   "k": "club"
+  },
+  "생명산업과학대학 1호관": {
+   "en": "Life and Industry Science Building 1"
+  },
+  "생명산업과학대학 2호관": {
+   "en": "Life and Industry Science Building 2"
+  },
+  "생명산업과학대학 온실": {
+   "en": "Life and Industry Science Greenhouse"
+  },
+  "학군단": {
+   "en": "ROTC Building"
+  },
+  "제1중앙공급실": {
+   "en": "Central Supply Room 1"
+  },
+  "70주년기념관": {
+   "en": "70th Anniversary Hall"
+  },
+  "사범대학 1호관": {
+   "en": "College of Education Building 1"
+  },
+  "사범대학 2호관": {
+   "en": "College of Education Building 2"
+  },
+  "사범대학 3호관": {
+   "en": "College of Education Building 3"
+  },
+  "인문예술대학": {
+   "en": "College of Humanities and Arts"
+  },
+  "창업보육센터": {
+   "en": "Business Incubation Center"
+  },
+  "공동실험실습관": {
+   "en": "Joint Research Lab Building"
+  },
+  "친환경농업센터": {
+   "en": "Eco-friendly Agriculture Center"
+  },
+  "국립순천대학교 박물관": {
+   "en": "University Museum"
+  },
+  "컨벤션관": {
+   "en": "Convention Hall"
+  },
+  "산학협력관": {
+   "en": "Industry Collaboration Building"
+  }
+ },
+ "overrides_osm": {
+  "366373754": {
+   "n": "체육관",
+   "en": "Gymnasium"
+  },
+  "366373757": {
+   "n": "기초교육관",
+   "en": "Liberal Education Hall"
+  }
+ }
+}
