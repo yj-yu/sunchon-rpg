@@ -168,3 +168,15 @@ window.SCHOOL.landmarks = [
  {"id": "gate", "kind": "gate", "style": "arch", "at": [338, 12], "name": ["순천대학교 정문", "SCNU Main Gate"], "plate": ["국립순천대학교", "SUNCHON NATIONAL UNIVERSITY"], "about": ["순천대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "SCNU Main Gate. Plenty of people pass under the school sign every day."]},
  {"id": "mascot", "kind": "animal", "at": [80, 40]}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): loop는 campus-traffic.js 의 고리 이름, stops는 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리] */
+window.SCHOOL.shuttle = Object.assign({ loop: "east", stops: [
+    ["hq", "대학본부", "University HQ", "대학본부", null, 3.5],
+    ["union", "학생회관", "Student Center", "학생회관", null, 3.5],
+    ["edu", "사범대학", "College of Education", "사범대학 1호관", null, 3.5],
+    ["eng", "공과대학", "College of Engineering", "공과대학 1호관", null, 3.5],
+    ["lab", "공동실험실습관", "Joint Research Lab", "공동실험실습관", null, 3.5],
+    ["bio", "생명산업과학대학", "Life and Industry Science", "생명산업과학대학 1호관", null, 3.5],
+    ["museum", "70주년기념관", "70th Anniversary Hall", "70주년기념관", null, 3.5],
+    ["arts", "인문예술대학", "Humanities and Arts", "인문예술대학", null, 3.5]
+  ] }, window.SCHOOL.shuttle || {});
