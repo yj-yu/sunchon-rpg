@@ -1,4 +1,5 @@
 {
+  "ref_prefix": "^\\s*([A-Z]\\d+(?:-\\d+)?)\\s+",
  "school": "국립순천대학교",
  "school_en": "Sunchon National University",
  "name": "국립순천대학교 순천캠퍼스",
