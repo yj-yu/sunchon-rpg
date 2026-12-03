@@ -136,6 +136,26 @@ window.SCHOOL = {
    "kind": "dorm",
    "goal": 4,
    "xp": 80
+  },
+  {
+   "id": "pharm",
+   "t": [
+    "약학대학 들르기",
+    "Visit the College of Pharmacy"
+   ],
+   "rx": "약학대학",
+   "goal": 1,
+   "xp": 40
+  },
+  {
+   "id": "halls",
+   "t": [
+    "향림관, 청운관, 진리관 찾아가기",
+    "Find Hyangnim, Cheongun and Jilli halls"
+   ],
+   "rx": "향림관|청운관|진리관",
+   "goal": 3,
+   "xp": 60
   }
  ],
  "testBuilding": "대학본부"
