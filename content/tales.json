@@ -273,18 +273,11 @@
   }
  ],
  "clubs": [
- {
-  "n": "밴드 동아리 뮤즈그린비",
-  "d": "학교 소식란에 공연 소식이 올라오는 밴드. 드럼 세팅이 끝나면 바로 첫 곡이다.",
-  "en": {
-   "n": "Muse Greenbi band club",
-   "d": "A band whose shows make the school news board. Once the drums are set, the first song starts."
-  }
- },
- null,
- null,
- null,
- null,
- null
-]
+  {"n": "밴드 동아리 뮤즈그린비", "d": "학교 소식란에 공연 소식이 올라오는 밴드. 드럼 세팅이 끝나면 바로 첫 곡이다.", "en": {"n": "Muse Greenbi band club", "d": "A band whose shows make the school news board. Once the drums are set, the first song starts."}},
+  null,
+  null,
+  null,
+  null,
+  {"n": "한식 동아리 수라", "d": "한식을 이론부터 배우고 직접 만들어 본다. 오늘 천막엔 나물 무침이 놓였다.", "en": {"n": "Sura Korean cuisine club", "d": "They learn Korean cooking from theory, then make it themselves. Today the tent has seasoned greens on the table."}}
+ ]
 }

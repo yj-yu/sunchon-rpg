@@ -31,3 +31,5 @@
 | 교목 낙우송, 교화 매화, 상징동물 독수리 | https://www.scnu.ac.kr/SCNU/cm/cntnts/cntntsView.do?mi=1141&cntntsId=1141 |
 | 교훈 Veritas, Creatio | https://en.wikipedia.org/wiki/Sunchon_National_University |
 | 향지연, 학생식당, 도서관, 웅지관 자리 | OpenStreetMap(campus.json) |
+
+- 동아리(요리): 국립순천대 조리 분야 동아리 활동 https://www.scnu.ac.kr/cooking/cm/cntnts/cntntsView.do?mi=2944&cntntsId=2030 (농구, 사진, 보드게임, 과학 칸은 확인 못 해 기본 천막)
