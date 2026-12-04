@@ -123,17 +123,17 @@
   }
  ],
  "finds": [
-  {"id": "cutlet", "icon": "🍛", "n": "치즈돈가스 식권", "d": "교내 신문 인기 투표 1등 메뉴의 식권. 키오스크에서 막 뽑았다.", "at": {"poi": "^학생식당$"}, "en": {"n": "Cheese cutlet meal ticket", "d": "A ticket for the campus paper's top voted dish, fresh from the kiosk."}},
-  {"id": "feather", "icon": "🪶", "n": "독수리 깃털", "d": "독수리 안에 '순천'을 숨긴 교표, 2009년 학생 작품에서 빠져나온 듯한 깃털.", "at": {"near": "^대학본부$"}, "en": {"n": "Eagle feather", "d": "A feather that seems to have slipped out of the emblem a student drew in 2009, the word Suncheon hidden in an eagle."}},
-  {"id": "plum", "icon": "🌸", "n": "매화 꽃잎", "d": "학교 꽃 매화의 꽃잎. 남쪽이라 봄이 남보다 한 걸음 빨리 온다.", "at": {"poi": "^향지연$"}, "en": {"n": "Plum blossom petal", "d": "A petal of the school flower. Down south, spring arrives a step early."}},
-  {"id": "cypress", "icon": "🌲", "n": "낙우송 잎", "d": "학교 나무 낙우송의 깃털 같은 잎. 가을이면 붉게 물들고 떨어진다.", "at": {"poi": "^C1 국립순천대학교 도서관$"}, "en": {"n": "Bald cypress needles", "d": "Feathery needles of the school tree. In autumn they turn rust red and fall."}},
-  {"id": "mic", "icon": "🎤", "n": "향림가요제 마이크", "d": "1980년대부터 이어 온 학생 가요제 무대의 마이크. 아직 떨리는 목소리가 묻어 있다.", "at": {"area": "^대운동장$"}, "en": {"n": "Song contest mic", "d": "A mic from the student song contest held since the 1980s. Nervous voices still cling to it."}},
-  {"id": "seat", "icon": "🎟️", "n": "433번 좌석표", "d": "70주년기념관 대공연장 맨 끝자리 표. 433석이니 마지막 번호다.", "at": {"near": "^70주년기념관$"}, "en": {"n": "Seat 433 ticket", "d": "A ticket for the very last seat in the 70th Anniversary Hall's 433-seat theater."}},
-  {"id": "scroll", "icon": "🖼️", "n": "옛 서화 엽서", "d": "박물관에서 가장 많은 소장품인 옛 서화를 담은 엽서.", "at": {"near": "^국립순천대학교 박물관$"}, "en": {"n": "Old painting postcard", "d": "A postcard of old paintings and calligraphy, the museum's largest collection."}},
-  {"id": "radio", "icon": "📻", "n": "1965 방송국 라디오", "d": "교내 방송국 첫 방송 해를 새긴 작은 라디오. 점심 방송이 잘 잡힌다.", "at": {"near": "^학생회관$"}, "en": {"n": "1965 radio", "d": "A little radio marked with the year campus broadcasting began. Picks up the lunch show clearly."}},
-  {"id": "seedling", "icon": "🌱", "n": "온실 모종 화분", "d": "농업학교 시절부터 내려온 손길로 키운 모종. 물만 잘 주면 된다.", "at": {"near": "^생명산업과학대학 온실$|^친환경농업센터$"}, "en": {"n": "Greenhouse seedling pot", "d": "A seedling raised by hands that go back to the farm school days. Just remember to water it."}},
-  {"id": "latin", "icon": "📝", "n": "Veritas, Creatio 쪽지", "d": "시험지 구석에 써 두면 왠지 똑똑해 보인다는 교훈 쪽지.", "at": {"near": "^기초교육관$"}, "en": {"n": "Veritas, Creatio note", "d": "A motto note. Scribble it in an exam corner and you somehow look smarter."}},
-  {"id": "key", "icon": "🔑", "n": "웅지관 방 열쇠", "d": "2018년 1월에 다 지은 생활관 웅지관의 열쇠. 웅지는 큰 뜻이라는 말이다.", "at": {"poi": "^A13 웅지관$"}, "en": {"n": "Ungji Hall room key", "d": "A key to Ungji Hall, the dorm finished in January 2018. Ungji means a grand ambition."}}
+  {"id": "cutlet", "icon": "🍛", "n": "치즈돈가스 식권", "d": "교내 신문 인기 투표 1등 메뉴의 식권. 키오스크에서 막 뽑았다.", "h": "줄 서서 키오스크를 누르는 식당", "at": {"poi": "^학생식당$"}, "en": {"n": "Cheese cutlet meal ticket", "d": "A ticket for the campus paper's top voted dish, fresh from the kiosk.", "h": "The dining hall where people queue at the kiosk"}},
+  {"id": "feather", "icon": "🪶", "n": "독수리 깃털", "d": "독수리 안에 '순천'을 숨긴 교표, 2009년 학생 작품에서 빠져나온 듯한 깃털.", "h": "학교 살림을 다 맡아 보는 본부 건물", "at": {"near": "^대학본부$"}, "en": {"n": "Eagle feather", "d": "A feather that seems to have slipped out of the emblem a student drew in 2009, the word Suncheon hidden in an eagle.", "h": "The building that runs the whole school"}},
+  {"id": "plum", "icon": "🌸", "n": "매화 꽃잎", "d": "학교 꽃 매화의 꽃잎. 남쪽이라 봄이 남보다 한 걸음 빨리 온다.", "h": "이름에 향이 들어간 연못가", "at": {"poi": "^향지연$"}, "en": {"n": "Plum blossom petal", "d": "A petal of the school flower. Down south, spring arrives a step early.", "h": "By the pond with a scent in its name"}},
+  {"id": "cypress", "icon": "🌲", "n": "낙우송 잎", "d": "학교 나무 낙우송의 깃털 같은 잎. 가을이면 붉게 물들고 떨어진다.", "h": "80만 권 책이 사는 건물 곁", "at": {"poi": "^C1 국립순천대학교 도서관$"}, "en": {"n": "Bald cypress needles", "d": "Feathery needles of the school tree. In autumn they turn rust red and fall.", "h": "Beside the home of 800,000 books"}},
+  {"id": "mic", "icon": "🎤", "n": "향림가요제 마이크", "d": "1980년대부터 이어 온 학생 가요제 무대의 마이크. 아직 떨리는 목소리가 묻어 있다.", "h": "가요제 무대가 서는 넓은 운동장", "at": {"area": "^대운동장$"}, "en": {"n": "Song contest mic", "d": "A mic from the student song contest held since the 1980s. Nervous voices still cling to it.", "h": "The big field where the song contest stage goes up"}},
+  {"id": "seat", "icon": "🎟️", "n": "433번 좌석표", "d": "70주년기념관 대공연장 맨 끝자리 표. 433석이니 마지막 번호다.", "h": "일흔 번째 생일을 이름에 단 공연장", "at": {"near": "^70주년기념관$"}, "en": {"n": "Seat 433 ticket", "d": "A ticket for the very last seat in the 70th Anniversary Hall's 433-seat theater.", "h": "The concert hall named for a seventieth birthday"}},
+  {"id": "scroll", "icon": "🖼️", "n": "옛 서화 엽서", "d": "박물관에서 가장 많은 소장품인 옛 서화를 담은 엽서.", "h": "전남 동부에서 처음 문을 연 전시관", "at": {"near": "^국립순천대학교 박물관$"}, "en": {"n": "Old painting postcard", "d": "A postcard of old paintings and calligraphy, the museum's largest collection.", "h": "The first exhibition hall to open in eastern Jeonnam"}},
+  {"id": "radio", "icon": "📻", "n": "1965 방송국 라디오", "d": "교내 방송국 첫 방송 해를 새긴 작은 라디오. 점심 방송이 잘 잡힌다.", "h": "점심 줄이 길게 늘어서는 학생 건물", "at": {"near": "^학생회관$"}, "en": {"n": "1965 radio", "d": "A little radio marked with the year campus broadcasting began. Picks up the lunch show clearly.", "h": "The student building with the long lunch line"}},
+  {"id": "seedling", "icon": "🌱", "n": "온실 모종 화분", "d": "농업학교 시절부터 내려온 손길로 키운 모종. 물만 잘 주면 된다.", "h": "겨울에도 초록이 보이는 유리집", "at": {"near": "^생명산업과학대학 온실$|^친환경농업센터$"}, "en": {"n": "Greenhouse seedling pot", "d": "A seedling raised by hands that go back to the farm school days. Just remember to water it.", "h": "A glass house that stays green through winter"}},
+  {"id": "latin", "icon": "📝", "n": "Veritas, Creatio 쪽지", "d": "시험지 구석에 써 두면 왠지 똑똑해 보인다는 교훈 쪽지.", "h": "교양 강의실이 모인 건물 근처", "at": {"near": "^기초교육관$"}, "en": {"n": "Veritas, Creatio note", "d": "A motto note. Scribble it in an exam corner and you somehow look smarter.", "h": "Near the building full of general ed classrooms"}},
+  {"id": "key", "icon": "🔑", "n": "웅지관 방 열쇠", "d": "2018년 1월에 다 지은 생활관 웅지관의 열쇠. 웅지는 큰 뜻이라는 말이다.", "h": "2018년 겨울에 다 지은 생활관", "at": {"poi": "^A13 웅지관$"}, "en": {"n": "Ungji Hall room key", "d": "A key to Ungji Hall, the dorm finished in January 2018. Ungji means a grand ambition.", "h": "The dorm finished in the winter of 2018"}}
  ],
  "folks": [
   {
@@ -152,6 +152,10 @@
     "2등 닭갈비 덮밥은 한 해 빠졌다가 돌아왔어요. 그해 친구들이 꽤 서운해했죠.",
     "키오스크 앞에 식권 하나 떨어져 있던데, 주인 없으면 치즈돈가스 드세요."
    ],
+   "after": [
+    "대운동장까지 다녀왔어요? 향림대동제 땐 거기서 가요제가 열려요. 끝나면 다들 학식 얘기로 돌아오지만요.",
+    "다음 메뉴 투표 땐 닭갈비 덮밥한테도 한 표 줄까 봐요. 돌아온 게 반가워서요."
+   ],
    "en": {
     "n": "Cheese cutlet champion",
     "role": "A student who never misses the campus paper's menu poll",
@@ -159,6 +163,10 @@
      "When the campus paper asked about favorite menus, cheese pork cutlet came first. I added my vote.",
      "Number two, chicken galbi rice bowl, vanished for a year and came back. My friends missed it badly.",
      "There's a meal ticket by the kiosk. If no one claims it, go have the cheese cutlet."
+    ],
+    "after": [
+     "Did you make it to the main field? That's where the song contest happens during Hyangnim Daedongje. Afterwards everyone drifts back to talking about cafeteria food.",
+     "Next menu vote I might give the dakgalbi rice bowl a vote too. I'm glad it came back."
     ]
    }
   },
@@ -232,6 +240,10 @@
     "가장 많은 건 옛 서화예요. 엽서로 만든 것도 있으니 하나 챙겨 가요.",
     "1935년 농업학교 이야기가 궁금하면 정문부터 걸어 봐요."
    ],
+   "after": [
+    "정문에서 박물관까지 걸었으면 1935년부터 지금까지 한 번에 지나온 셈이에요.",
+    "다음엔 서화 한 점만 골라서 오래 봐요. 그게 기증하신 분께 드리는 인사 같아요."
+   ],
    "en": {
     "n": "Museum calligraphy guide",
     "role": "A history student who helps with museum tours on weekends",
@@ -240,6 +252,10 @@
      "Of about 7,400 items, more than 6,000 came in one donation in 1999. One person's gift filled a museum.",
      "Old calligraphy and paintings make up most of it. There are postcards too, take one.",
      "If you're curious about the 1935 farm school, start walking from the main gate."
+    ],
+    "after": [
+     "Walking from the main gate to the museum, you've passed from 1935 to today in one go.",
+     "Next time, pick a single painting and look at it for a long while. It feels like a thank you to the donor."
     ]
    }
   },
@@ -260,6 +276,10 @@
     "학교 꽃이 매화라 봄이 오면 여기부터 환해져요. 남쪽이라 봄이 한 걸음 빨라요.",
     "교훈이 Veritas, Creatio래요. 진리와 창조. 벤치에 앉아 있으면 둘 다 조금씩 오는 것 같아요."
    ],
+   "after": [
+    "학생회관 앞까지 다 돌았네요. 진리랑 창조 중에 뭐가 더 찾아왔어요? 저는 오늘 배고픔이 제일 먼저 왔어요.",
+    "매화 필 때 다시 와요. 그땐 벤치 경쟁이 더 치열하지만요."
+   ],
    "en": {
     "n": "Hyangjiyeon bench regular",
     "role": "A senior waiting for the plum blossoms on a Hyangjiyeon bench",
@@ -268,6 +288,10 @@
      "Waiting for a free bench here is a little exam of its own. I've been sitting it for four years.",
      "The school flower is the plum blossom, so spring lights up here first. Down south, spring comes a step early.",
      "The motto is Veritas, Creatio. Truth and creation. Sitting on this bench, a little of both seems to arrive."
+    ],
+    "after": [
+     "You walked all the way to the Student Union. Which found you first, truth or creation? For me today it was hunger.",
+     "Come back when the plum trees bloom. The bench competition gets fiercer then, though."
     ]
    }
   }

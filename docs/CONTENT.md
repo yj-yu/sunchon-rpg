@@ -33,3 +33,4 @@
 | 향지연, 학생식당, 도서관, 웅지관 자리 | OpenStreetMap(campus.json) |
 
 - 동아리(요리): 국립순천대 조리 분야 동아리 활동 https://www.scnu.ac.kr/cooking/cm/cntnts/cntntsView.do?mi=2944&cntntsId=2030 (농구, 사진, 보드게임, 과학 칸은 확인 못 해 기본 천막)
+- 응원단: 공개 자료(학교 홈페이지, 언론)에서 이름을 확인하지 못해 응원단(cheer)은 넣지 않았다(2026-12-04). 행사는 lore.json seasons에 있고 출처는 위 표.
