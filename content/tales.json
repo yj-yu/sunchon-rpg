@@ -271,5 +271,20 @@
     ]
    }
   }
- ]
+ ],
+ "clubs": [
+ {
+  "n": "밴드 동아리 뮤즈그린비",
+  "d": "학교 소식란에 공연 소식이 올라오는 밴드. 드럼 세팅이 끝나면 바로 첫 곡이다.",
+  "en": {
+   "n": "Muse Greenbi band club",
+   "d": "A band whose shows make the school news board. Once the drums are set, the first song starts."
+  }
+ },
+ null,
+ null,
+ null,
+ null,
+ null
+]
 }
