@@ -1,0 +1,138 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "hyangnim",
+   "icon": "🌲",
+   "n": "향림, 향기로운 숲",
+   "intro": "이 학교 학생들은 스스로를 향림인이라 부른다. 향림(香林)은 향기로운 숲이라는 뜻. 축제도, 생활관도, 가요제도 이 이름을 단다. 향림이라는 이름이 붙은 하루를 따라 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {"poi": "^학생식당$", "near": "^학생회관$"},
+     "n": "학생식당",
+     "t": "하루는 점심 줄에서 시작한다. 교내 신문이 학생들에게 물어본 인기 메뉴 1등은 치즈돈가스였다. 2등 닭갈비 덮밥은 한 해 빠졌다가 다시 돌아왔다.",
+     "en": {"n": "Student Cafeteria", "t": "The day starts in the lunch line. When the campus paper asked students for their favorite menu, cheese pork cutlet came first. Runner-up chicken galbi rice bowl vanished for a year, then made a comeback."}
+    },
+    {
+     "at": {"near": "^향림관$"},
+     "n": "향림관",
+     "t": "2002년에 세 동으로 지은 생활관. 축제와 이름이 같아서, 봄밤 노랫소리가 넘어오면 방 안에서도 축제에 온 기분이 든다.",
+     "en": {"n": "Hyangnim Hall", "t": "A dorm built in 2002 as three wings. It shares a name with the festival, so when songs drift over on spring nights, you feel like you're at the party from your own room."}
+    },
+    {
+     "at": {"near": "^70주년기념관$"},
+     "n": "70주년기념관",
+     "t": "대공연장에 433석이 있는 건물. 방송제와 공연 연습이 겹치는 날이면 복도에서 음향 점검 소리가 끊이지 않는다.",
+     "en": {"n": "70th Anniversary Memorial Hall", "t": "Its main hall seats 433. On days when broadcast festival rehearsals overlap with show practice, sound checks echo down the halls nonstop."}
+    },
+    {
+     "at": {"area": "^대운동장$", "spot": "field"},
+     "n": "대운동장",
+     "t": "초여름 향림대동제의 큰 무대가 여기 선다. 학생이 직접 오르는 향림가요제는 1980년대부터 이어 온 순서다. 이날만큼은 동네 사람들도 같이 운동장을 채운다.",
+     "en": {"n": "Main Field", "t": "The big stage for the early summer Hyangnim Daedongje goes up here. The student-run Hyangnim Song Contest has been part of it since the 1980s. For one night, neighbors fill the field too."}
+    }
+   ],
+   "quiz": {
+    "q": "향림(香林)은 어떤 뜻일까요?",
+    "o": ["향기로운 숲", "푸른 바다", "높은 언덕"],
+    "a": 0,
+    "en": {"q": "What does Hyangnim (香林) mean?", "o": ["Fragrant forest", "Blue sea", "High hill"]}
+   },
+   "en": {"n": "Hyangnim, the Fragrant Forest", "intro": "Students here call themselves Hyangnim people. Hyangnim means fragrant forest, and the festival, a dorm and a song contest all carry the name. Follow a day that wears it."}
+  },
+  {
+   "id": "farmschool",
+   "icon": "🌾",
+   "n": "1935 농업학교에서",
+   "intro": "1935년, 학교를 위해 내놓은 땅 위에 순천공립농업학교가 문을 열었다. 농림 고등학교와 전문학교를 거쳐 1991년 종합대학교가 되기까지, 그 길을 거슬러 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {"spot": "gate"},
+     "n": "정문",
+     "t": "중앙로에서 들어서는 문. 아흔 해 전 이 땅은 누군가 학교를 세우라고 내놓은 땅이었다. 그 마음 위로 오늘도 버스가 '순천대학교' 정류장에 선다.",
+     "en": {"n": "Main Gate", "t": "The gate off Jungang-ro. Ninety years ago, this land was given so a school could stand here. Buses still pull up at the stop simply named Sunchon National University."}
+    },
+    {
+     "at": {"near": "^생명산업과학대학 1호관$"},
+     "n": "생명산업과학대학",
+     "t": "농업학교의 뿌리가 가장 진하게 남은 곳. 1982년 4년제 대학이 될 때 처음 열린 열 개 학과 가운데에도 농학과가 있었다.",
+     "en": {"n": "College of Life Science and Natural Resources", "t": "Where the farm school's roots run deepest. When it became a four-year college in 1982, agronomy was among the first ten departments."}
+    },
+    {
+     "at": {"near": "^생명산업과학대학 온실$|^친환경농업센터$"},
+     "n": "온실과 농업센터",
+     "t": "겨울에도 초록이 보이는 온실. 강의실에서 배운 것을 손으로 길러 보는 자리라, 농업학교 시절과 하는 일이 크게 다르지 않다.",
+     "en": {"n": "Greenhouse and Farm Center", "t": "A greenhouse that stays green in winter. It's where lessons from the classroom get grown by hand, not so different from the farm school days."}
+    },
+    {
+     "at": {"near": "^대학본부$"},
+     "n": "대학본부",
+     "t": "1991년 단과대학 다섯 개를 거느린 종합대학교가 되었다. 독수리 몸 안에 '순천' 글자를 숨긴 지금의 교표는 2009년 한 학생이 만든 것이다.",
+     "en": {"n": "University Headquarters", "t": "In 1991 it became a full university with five colleges. Today's emblem, the word Suncheon hidden inside an eagle, was designed by a student in 2009."}
+    },
+    {
+     "at": {"near": "^국립순천대학교 박물관$", "poi": "^순천대학교 박물관$"},
+     "n": "대학 박물관",
+     "t": "1987년에 문을 연, 전남 동부에서 처음 생긴 박물관. 소장품 7,400점쯤 가운데 6,000점 넘는 유물이 1999년 한 번의 기증으로 들어왔다. 가장 많은 건 옛 서화다.",
+     "en": {"n": "University Museum", "t": "Opened in 1987, the first museum in eastern South Jeolla. Of its roughly 7,400 items, over 6,000 arrived in a single 1999 donation, and old paintings and calligraphy make up the largest share."}
+    }
+   ],
+   "quiz": {
+    "q": "1935년 처음 문을 연 이 학교는 어떤 학교였을까요?",
+    "o": ["농업학교", "사범학교", "상업학교"],
+    "a": 0,
+    "en": {"q": "What kind of school opened here first in 1935?", "o": ["An agricultural school", "A teachers' school", "A commercial school"]}
+   },
+   "en": {"n": "From the 1935 Farm School", "intro": "In 1935, Suncheon Public Agricultural School opened on land donated for it. Walk back through its path to becoming a full university in 1991."}
+  },
+  {
+   "id": "veritas",
+   "icon": "📖",
+   "n": "진리와 창조 사이",
+   "intro": "교훈은 라틴어로 Veritas, Creatio. 진리와 창조다. 강의실에서 도서관으로, 물가에서 마당으로, 공부하고 숨 돌리는 길을 걸어 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {"near": "^기초교육관$"},
+     "n": "기초교육관",
+     "t": "새내기들이 교양 강의실을 찾아 가장 많이 헤매는 건물. 한 학기가 지나면 눈 감고도 찾아간다.",
+     "en": {"n": "Basic Education Hall", "t": "The building where freshmen get lost most looking for their general ed classrooms. One semester later they could find it blindfolded."}
+    },
+    {
+     "at": {"poi": "^C1 국립순천대학교 도서관$"},
+     "n": "중앙도서관",
+     "t": "캠퍼스 한가운데 자리한 도서관에 책이 80만 권쯤 있다. 시험 기간엔 자리보다 자판기 커피가 먼저 동난다.",
+     "en": {"n": "Central Library", "t": "Right in the middle of campus, holding about 800,000 books. During exams the vending machine coffee runs out before the seats do."}
+    },
+    {
+     "at": {"poi": "^향지연$", "spot": "pond"},
+     "n": "향지연",
+     "t": "향지연이라 불리는 물가. 이름에도 향(香)이 들어 있다. 벤치 하나 비는 걸 기다리는 것도 이곳의 작은 시험이다.",
+     "en": {"n": "Hyangjiyeon", "t": "A waterside spot called Hyangjiyeon, fragrance in its name too. Waiting for a bench to free up is a small test of its own."}
+    },
+    {
+     "at": {"spot": "park", "near": "^학생회관$"},
+     "n": "학생회관 앞",
+     "t": "수업 사이 사람들이 모이는 마당. 1965년에 첫 방송을 한 교내 방송국 소리가 점심때면 이 근처에 흐른다.",
+     "en": {"n": "Outside the Student Center", "t": "The yard where people gather between classes. At lunch, the campus broadcasting station, on air since 1965, drifts through here."}
+    }
+   ],
+   "en": {"n": "Between Truth and Creation", "intro": "The motto is Latin: Veritas, Creatio, truth and creation. Walk a route of studying and breathing, from classroom to library, waterside to courtyard."}
+  }
+ ],
+ "finds": [
+  {"id": "cutlet", "icon": "🍛", "n": "치즈돈가스 식권", "d": "교내 신문 인기 투표 1등 메뉴의 식권. 키오스크에서 막 뽑았다.", "at": {"poi": "^학생식당$"}, "en": {"n": "Cheese cutlet meal ticket", "d": "A ticket for the campus paper's top voted dish, fresh from the kiosk."}},
+  {"id": "feather", "icon": "🪶", "n": "독수리 깃털", "d": "독수리 안에 '순천'을 숨긴 교표, 2009년 학생 작품에서 빠져나온 듯한 깃털.", "at": {"near": "^대학본부$"}, "en": {"n": "Eagle feather", "d": "A feather that seems to have slipped out of the emblem a student drew in 2009, the word Suncheon hidden in an eagle."}},
+  {"id": "plum", "icon": "🌸", "n": "매화 꽃잎", "d": "학교 꽃 매화의 꽃잎. 남쪽이라 봄이 남보다 한 걸음 빨리 온다.", "at": {"poi": "^향지연$"}, "en": {"n": "Plum blossom petal", "d": "A petal of the school flower. Down south, spring arrives a step early."}},
+  {"id": "cypress", "icon": "🌲", "n": "낙우송 잎", "d": "학교 나무 낙우송의 깃털 같은 잎. 가을이면 붉게 물들고 떨어진다.", "at": {"poi": "^C1 국립순천대학교 도서관$"}, "en": {"n": "Bald cypress needles", "d": "Feathery needles of the school tree. In autumn they turn rust red and fall."}},
+  {"id": "mic", "icon": "🎤", "n": "향림가요제 마이크", "d": "1980년대부터 이어 온 학생 가요제 무대의 마이크. 아직 떨리는 목소리가 묻어 있다.", "at": {"area": "^대운동장$"}, "en": {"n": "Song contest mic", "d": "A mic from the student song contest held since the 1980s. Nervous voices still cling to it."}},
+  {"id": "seat", "icon": "🎟️", "n": "433번 좌석표", "d": "70주년기념관 대공연장 맨 끝자리 표. 433석이니 마지막 번호다.", "at": {"near": "^70주년기념관$"}, "en": {"n": "Seat 433 ticket", "d": "A ticket for the very last seat in the 70th Anniversary Hall's 433-seat theater."}},
+  {"id": "scroll", "icon": "🖼️", "n": "옛 서화 엽서", "d": "박물관에서 가장 많은 소장품인 옛 서화를 담은 엽서.", "at": {"near": "^국립순천대학교 박물관$"}, "en": {"n": "Old painting postcard", "d": "A postcard of old paintings and calligraphy, the museum's largest collection."}},
+  {"id": "radio", "icon": "📻", "n": "1965 방송국 라디오", "d": "교내 방송국 첫 방송 해를 새긴 작은 라디오. 점심 방송이 잘 잡힌다.", "at": {"near": "^학생회관$"}, "en": {"n": "1965 radio", "d": "A little radio marked with the year campus broadcasting began. Picks up the lunch show clearly."}},
+  {"id": "seedling", "icon": "🌱", "n": "온실 모종 화분", "d": "농업학교 시절부터 내려온 손길로 키운 모종. 물만 잘 주면 된다.", "at": {"near": "^생명산업과학대학 온실$|^친환경농업센터$"}, "en": {"n": "Greenhouse seedling pot", "d": "A seedling raised by hands that go back to the farm school days. Just remember to water it."}},
+  {"id": "latin", "icon": "📝", "n": "Veritas, Creatio 쪽지", "d": "시험지 구석에 써 두면 왠지 똑똑해 보인다는 교훈 쪽지.", "at": {"near": "^기초교육관$"}, "en": {"n": "Veritas, Creatio note", "d": "A motto note. Scribble it in an exam corner and you somehow look smarter."}},
+  {"id": "key", "icon": "🔑", "n": "웅지관 방 열쇠", "d": "2018년 1월에 다 지은 생활관 웅지관의 열쇠. 웅지는 큰 뜻이라는 말이다.", "at": {"poi": "^A13 웅지관$"}, "en": {"n": "Ungji Hall room key", "d": "A key to Ungji Hall, the dorm finished in January 2018. Ungji means a grand ambition."}}
+ ]
+}

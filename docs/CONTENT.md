@@ -18,3 +18,16 @@
 | 박물관 약 7,400점과 고고실(백제, 신라 유물), 도서관 캠퍼스 중앙 약 80만 권, 방송국 1965년 | 한국어 위키백과 「국립순천대학교」 https://ko.wikipedia.org/wiki/국립순천대학교 |
 | 교훈 Veritas, Creatio, 학교 색 파랑 | 영어 위키백과 「Sunchon National University」 https://en.wikipedia.org/wiki/Sunchon_National_University |
 | 2025년 3월 애니메이션 문화콘텐츠 순천캠퍼스(원도심 중앙시장 근처) | 서울신문 2025-03-14 https://m.go.seoul.co.kr/news/2025/03/14/20250314500065 |
+
+## 이야기 길(tales.json)
+
+`content/tales.json`(이야기 길 3개, 명물 11개)에 쓴 사실의 출처. 문장은 새로 썼다.
+
+| 내용 | 출처 |
+| --- | --- |
+| 1935년 기부 부지의 순천공립농업학교, 1982년 4년제 10개 학과, 1991년 종합대학교, 2009년 학생이 만든 독수리 교표, 박물관 1987년과 소장품 7,400여 점(1999년 6,000여 점 기증, 서화류가 가장 많음), 향림관 2002년 3개 동, 웅지관 2018년 1월, 향림가요제(1986년 제3회), 방송국 1965년, 도서관 약 80만 권, 70주년기념관 433석 | https://ko.wikipedia.org/wiki/국립순천대학교 |
+| 향림대동제(대운동장, 초여름, 향림가요제, 지역민 참여) | https://brunch.co.kr/@angum4/17243 |
+| 학생을 향림인이라 부름, '청춘의 숲, 香林', 학생식당 인기 메뉴(치즈돈가스, 닭갈비 덮밥, 라면) | 교내 신문 512호(2022-02-21) https://www.scnu.ac.kr/upload/html/themes/ibook/newspaper/2022_pdf/scnunew_512_20220221.pdf |
+| 교목 낙우송, 교화 매화, 상징동물 독수리 | https://www.scnu.ac.kr/SCNU/cm/cntnts/cntntsView.do?mi=1141&cntntsId=1141 |
+| 교훈 Veritas, Creatio | https://en.wikipedia.org/wiki/Sunchon_National_University |
+| 향지연, 학생식당, 도서관, 웅지관 자리 | OpenStreetMap(campus.json) |
