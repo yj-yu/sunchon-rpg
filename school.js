@@ -203,5 +203,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["꼬막비빔밥", "Cockle bibimbap", "🥗", 1.15, 160], ["짱뚱어탕", "Mudskipper soup", "🍲", 1.12, 190]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 위키백과(국립순천대학교)의 준공 연도(도서관 1989, 70주년기념관, 국제문화컨벤션관 2015 설계공모, BTL 생활관 2008)를 근거로 옛 건물은 콘크리트와 벽돌, 새 기념관과 컨벤션관은 유리로 둠. 외벽 재료를 직접 적은 자료는 찾지 못함
-window.SCHOOL.facades = { mix: { ribbon: .45, brick: .4, glass: .1, stone: .05 }, names: [["대학본부","stone"], ["70주년기념관|컨벤션관","glass"], ["미래창조관|산학협력관|약학대학","glass"], ["박물관","stone"], ["학생회관|제1중앙공급실","ribbon"], ["체육관","ribbon"], ["온실","glass"]] };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 위키백과(국립순천대학교)의 준공 연도(도서관 1989, 70주년기념관, 국제문화컨벤션관 2015 설계공모, BTL 생활관 2008)를 근거로 옛 건물은 콘크리트와 벽돌, 새 기념관과 컨벤션관은 유리로 둠. 외벽 재료를 직접 적은 자료는 찾지 못함 로드뷰(2026-12-04): 공과대학 1호관은 연회색 석재판에 회색 금속 격자, 깊게 들어간 네모 창.
+window.SCHOOL.facades = { mix: {stone:.4, ribbon:.3, brick:.2, glass:.1}, names: [["대학본부","stone"], ["70주년기념관|컨벤션관","glass"], ["미래창조관|산학협력관|약학대학","glass"], ["박물관","stone"], ["학생회관|제1중앙공급실","ribbon"], ["체육관","ribbon"], ["온실","glass"]], tint: {stone:"#e2e2e0"} };
