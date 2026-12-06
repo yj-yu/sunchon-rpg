@@ -295,6 +295,80 @@
         "n": "A Tiny Greenhouse Weather Station",
         "intro": "A fictional smart agriculture student is preparing a simulated greenhouse log for a campus festival. Walk to four places, compare light, temperature and water records, and finish the observation display. No real facilities or equipment are operated."
       }
+    },
+    {
+      "id": "dongcheon1962",
+      "icon": "🌧️",
+      "n": "동천이 넘친 날",
+      "intro": "학생들이 시험 전날 걷는 동천 둑길에는 아픈 기억이 하나 있다. 1962년 여름 이 물이 도시를 덮었다. 그날을 기억하며 물과 함께 사는 법을 생각해 보자.",
+      "xp": 70,
+      "steps": [
+        {
+          "at": {
+            "area": "^대운동장$"
+          },
+          "n": "기록적인 비",
+          "t": "1962년 8월 말, 순천에 195mm의 기록적인 비가 쏟아졌다. 넓은 운동장도 그만한 비를 받으면 금세 물웅덩이가 된다. 산에서 내려온 물은 모두 동천으로 모였다.",
+          "en": {
+            "n": "Record rain",
+            "t": "In late August 1962, a record 195 mm of rain fell on Suncheon. Even a wide sports field turns into a pond under that much rain, and all the water running off the hills gathered into the Dongcheon stream."
+          }
+        },
+        {
+          "at": {
+            "poi": "^매곡동 행정복지센터$"
+          },
+          "n": "둑이 무너지다",
+          "t": "물을 견디지 못한 동천 둑이 무너졌다. 도시의 3분의 2쯤이 물에 잠겼고, 131명이 숨지고 59명이 실종되었다. 도시가 겪은 큰 재해로 남아 있다.",
+          "en": {
+            "n": "The embankment gives way",
+            "t": "The Dongcheon embankment couldn't hold and collapsed. About two thirds of the city went under water; 131 people died and 59 went missing. It remains one of the great disasters the city has lived through."
+          }
+        },
+        {
+          "at": {
+            "near": "^국립순천대학교 박물관$"
+          },
+          "n": "기억을 남기는 일",
+          "t": "박물관은 옛 물건만 모으는 곳이 아니다. 도시가 겪은 일을 기록해 다음 세대가 잊지 않게 하는 것도 그 일이다. 민족문화대백과의 순천시 항목에도 이날의 홍수가 큰 재해로 적혀 있다.",
+          "en": {
+            "n": "Keeping the memory",
+            "t": "A museum doesn't only collect old objects; it also records what a city went through so the next generation won't forget. The Encyclopedia of Korean Culture's entry on Suncheon also notes this flood as a great disaster."
+          }
+        },
+        {
+          "at": {
+            "near": "^생명산업과학대학 온실$"
+          },
+          "n": "물을 잠시 담아 두는 그릇",
+          "t": "2019년 동천변에 저류지가 완공되었다. 큰비가 오면 물을 잠시 담아 두었다가 천천히 내보내 둑이 버티게 돕는다. 물을 막기만 하지 않고 쉬어 가게 하는 것이 오늘의 방법이다.",
+          "en": {
+            "n": "A basin that holds water for a while",
+            "t": "In 2019 a detention basin was completed along the Dongcheon. In heavy rain it holds water for a while and lets it out slowly, helping the embankments hold. Rather than only blocking water, today's approach gives it a place to rest."
+          }
+        }
+      ],
+      "quiz": {
+        "q": "2019년 동천변에 완공된, 큰비 때 물을 잠시 담아 두는 시설은?",
+        "o": [
+          "저류지",
+          "댐 발전소",
+          "수문 박물관"
+        ],
+        "a": 0,
+        "en": {
+          "q": "What facility, completed along the Dongcheon in 2019, holds water temporarily during heavy rain?",
+          "o": [
+            "A detention basin",
+            "A hydroelectric dam",
+            "A floodgate museum"
+          ]
+        }
+      },
+      "en": {
+        "n": "The Day the Dongcheon Overflowed",
+        "intro": "The Dongcheon embankment where students walk before exams holds a painful memory: in the summer of 1962 this water covered the city. Remember that day and think about how to live alongside water."
+      }
     }
   ],
   "finds": [
