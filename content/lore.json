@@ -1,51 +1,384 @@
 {
  "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
  "talk": [
-  {"t": "봄 축제 향림대동제 때는 저녁 내내 노래가 들려요. 과제는 잠시 미뤄요.", "en": "During the spring Hyangnim festival there's music all evening. Assignments can wait a bit."},
-  {"t": "가을에 순천만 갈대밭 가 보세요. 바람에 출렁이는 게 바다 같아요.", "en": "Go see the Suncheon Bay reeds in autumn. They ripple in the wind like a sea."},
-  {"t": "순천은 정원 도시라 그런지 산책할 데가 정말 많아요.", "en": "Suncheon is a garden city, so there are endless places to walk."},
-  {"t": "정문 앞 정류장 이름이 그냥 '순천대학교'예요. 버스 기사님 안내 들으면 바로 내려요.", "en": "The stop at the main gate is just Sunchon National University. Hop off when you hear it announced."},
-  {"t": "1935년에 농업학교로 시작했대요. 아흔 살 넘은 학교에 다니는 셈이에요.", "en": "It started as an agricultural school in 1935. I go to a school that's past ninety."},
-  {"t": "교훈이 라틴어로 Veritas, Creatio래요. 시험지에 쓰면 왠지 똑똑해 보여요.", "en": "The motto is Latin, Veritas and Creatio. Writing it on an exam makes you look smart somehow."},
-  {"t": "학교 엠블럼은 학생이 만든 거래요. 저도 뭔가 남기고 졸업하고 싶어요.", "en": "The emblem was designed by a student. I'd like to leave something behind too."},
-  {"t": "학교 색이 파랑이에요. 맑은 날 하늘이랑 맞춰 입은 것 같아요.", "en": "The school color is blue. On clear days it matches the sky."},
-  {"t": "농대 전통이 길어서 그런지 캠퍼스에 온실이랑 밭이 보여요.", "en": "With its long farming tradition, you'll spot greenhouses and fields around campus."},
-  {"t": "교내 방송국이 1965년에 시작했대요. 점심 방송 들으면서 밥 먹어요.", "en": "The campus radio started in 1965. I eat lunch to the noon broadcast."},
-  {"t": "동천 따라 걸으면 마음이 차분해져요. 시험 전날 코스예요.", "en": "Walking along the Dongcheon stream calms me down. It's my night-before-exam route."},
-  {"t": "원도심에도 캠퍼스가 새로 생겼대요. 애니메이션 쪽 공부를 한대요.", "en": "There's a new campus in the old downtown too, for animation and content studies."},
-  {"t": "시험 기간엔 도서관 앞 자판기 커피가 제일 빨리 떨어져요.", "en": "During exams the vending machine coffee by the library sells out first."},
-  {"t": "남쪽이라 겨울이 덜 매워요. 그래도 아침 바람은 무시하면 안 돼요.", "en": "Being down south, winters are milder. Still, don't underestimate the morning wind."}
+  {
+   "t": "봄 축제 향림대동제 때는 저녁 내내 노래가 들려요. 과제는 잠시 미뤄요.",
+   "en": "During the spring Hyangnim festival there's music all evening. Assignments can wait a bit."
+  },
+  {
+   "t": "가을에 순천만 갈대밭 가 보세요. 바람에 출렁이는 게 바다 같아요.",
+   "en": "Go see the Suncheon Bay reeds in autumn. They ripple in the wind like a sea."
+  },
+  {
+   "t": "순천은 정원 도시라 그런지 산책할 데가 정말 많아요.",
+   "en": "Suncheon is a garden city, so there are endless places to walk."
+  },
+  {
+   "t": "정문 앞 정류장 이름이 그냥 '순천대학교'예요. 버스 기사님 안내 들으면 바로 내려요.",
+   "en": "The stop at the main gate is just Sunchon National University. Hop off when you hear it announced."
+  },
+  {
+   "t": "1935년에 농업학교로 시작했대요. 아흔 살 넘은 학교에 다니는 셈이에요.",
+   "en": "It started as an agricultural school in 1935. I go to a school that's past ninety."
+  },
+  {
+   "t": "교훈이 라틴어로 Veritas, Creatio래요. 시험지에 쓰면 왠지 똑똑해 보여요.",
+   "en": "The motto is Latin, Veritas and Creatio. Writing it on an exam makes you look smart somehow."
+  },
+  {
+   "t": "학교 엠블럼은 학생이 만든 거래요. 저도 뭔가 남기고 졸업하고 싶어요.",
+   "en": "The emblem was designed by a student. I'd like to leave something behind too."
+  },
+  {
+   "t": "학교 색이 파랑이에요. 맑은 날 하늘이랑 맞춰 입은 것 같아요.",
+   "en": "The school color is blue. On clear days it matches the sky."
+  },
+  {
+   "t": "농대 전통이 길어서 그런지 캠퍼스에 온실이랑 밭이 보여요.",
+   "en": "With its long farming tradition, you'll spot greenhouses and fields around campus."
+  },
+  {
+   "t": "교내 방송국이 1965년에 시작했대요. 점심 방송 들으면서 밥 먹어요.",
+   "en": "The campus radio started in 1965. I eat lunch to the noon broadcast."
+  },
+  {
+   "t": "동천 따라 걸으면 마음이 차분해져요. 시험 전날 코스예요.",
+   "en": "Walking along the Dongcheon stream calms me down. It's my night-before-exam route."
+  },
+  {
+   "t": "원도심에도 캠퍼스가 새로 생겼대요. 애니메이션 쪽 공부를 한대요.",
+   "en": "There's a new campus in the old downtown too, for animation and content studies."
+  },
+  {
+   "t": "시험 기간엔 도서관 앞 자판기 커피가 제일 빨리 떨어져요.",
+   "en": "During exams the vending machine coffee by the library sells out first."
+  },
+  {
+   "t": "남쪽이라 겨울이 덜 매워요. 그래도 아침 바람은 무시하면 안 돼요.",
+   "en": "Being down south, winters are milder. Still, don't underestimate the morning wind."
+  }
  ],
  "near": [
-  {"rx": "향림관", "t": "향림관이에요. 봄 축제랑 이름이 같아서 축제 때면 괜히 뿌듯해요.", "en": "That's Hyangnim Hall. It shares a name with the spring festival, so I feel proud come festival time."},
-  {"rx": "진리관|창조관|인재관|청운관|우정원", "t": "생활관 동들이 이 근처에 모여 있어요. 밤에도 불빛이 따뜻해요.", "en": "The dorm halls cluster around here. Their lights look warm at night."},
-  {"rx": "박물관", "t": "박물관은 전남 동부에서 처음 생긴 박물관이래요. 백제와 신라 유물도 있어요.", "en": "The museum was the first in eastern South Jeolla. It has Baekje and Silla artifacts too."},
-  {"rx": "70주년기념관", "t": "70주년기념관 대공연장은 433석이래요. 공연 있는 날은 꽉 차요.", "en": "The main hall in the 70th Anniversary Hall seats 433. It fills up on show nights."},
-  {"rx": "컨벤션관", "t": "컨벤션관에서 큰 행사가 자주 열려요. 정장 입은 사람 보이면 그날이에요.", "en": "Big events happen at the Convention Hall. If you see suits, that's the day."},
-  {"rx": "생명산업과학대학", "t": "생명산업과학대학 온실 쪽은 겨울에도 초록이 보여요.", "en": "By the life science college greenhouses, you see green even in winter."},
-  {"rx": "학생회관", "t": "학생회관은 점심 줄이 길어요. 친구랑 수다 떨면 금방이에요.", "en": "The Student Center lunch line is long. Chat with a friend and it flies by."},
-  {"rx": "대학본부", "t": "대학본부예요. 장학금 서류 낼 때 꼭 한 번은 오게 돼요.", "en": "That's the University Headquarters. You'll end up here at least once for scholarship forms."},
-  {"rx": "약학대학", "t": "약학대학이에요. 실험 가운 입은 사람들이 바쁘게 지나가요.", "en": "That's the College of Pharmacy. People in lab coats hurry past."},
-  {"rx": "공과대학", "t": "공과대학 호관들이에요. 밤에도 실습실 불이 늦게까지 켜져 있곤 해요.", "en": "The engineering halls. The lab lights often stay on late into the night."},
-  {"rx": "사범대학", "t": "사범대학이에요. 모의 수업 연습하는 목소리가 복도까지 들려요.", "en": "The College of Education. You can hear practice lessons echoing down the hall."},
-  {"rx": "인문예술대학", "t": "인문예술대학이에요. 전시 포스터가 자주 바뀌어서 지나갈 때마다 새로워요.", "en": "The College of Humanities and Arts. The exhibition posters change so often it feels new every time."},
-  {"rx": "체육관", "t": "체육관이에요. 공 튀기는 소리가 밖까지 울려요.", "en": "The gym. You can hear basketballs bouncing from outside."},
-  {"rx": "기초교육관", "t": "기초교육관이에요. 신입생 때 교양 수업 들으러 제일 많이 오는 곳이죠.", "en": "The Basic Education Hall. Freshmen end up here most for general education classes."},
-  {"rx": "산학협력관|창업보육센터", "t": "산학협력관 쪽이에요. 학교에서 시작한 작은 회사들이 여기서 자라요.", "en": "Around the industry collaboration building. Small startups born on campus grow up here."},
-  {"rx": "친환경농업센터|온실", "t": "친환경 농업 연구하는 곳이에요. 농업학교로 시작한 학교라 이쪽이 뿌리 같아요.", "en": "This is where eco-friendly farming is studied. The school began as an agricultural school, so this feels like its roots."},
-  {"rx": "도서관", "t": "도서관 앞 광장이에요. 달마다 작은 행사가 열리고, 봄이면 정문부터 꽃길이 이어져요.", "en": "The library plaza. A small event pops up every month, and in spring a flower path runs here from the main gate."},
-  {"rx": "학생식당", "t": "학생식당이에요. 여름엔 동네 가게 돕는 휴무일도 있어서 그날은 북문 밥집으로 가요.", "en": "The student cafeteria. In summer it takes days off to help local shops, so we head to the north gate eateries."}
+  {
+   "rx": "향림관",
+   "t": "향림관이에요. 봄 축제랑 이름이 같아서 축제 때면 괜히 뿌듯해요.",
+   "en": "That's Hyangnim Hall. It shares a name with the spring festival, so I feel proud come festival time."
+  },
+  {
+   "rx": "진리관|창조관|인재관|청운관|우정원",
+   "t": "생활관 동들이 이 근처에 모여 있어요. 밤에도 불빛이 따뜻해요.",
+   "en": "The dorm halls cluster around here. Their lights look warm at night."
+  },
+  {
+   "rx": "박물관",
+   "t": "박물관은 전남 동부에서 처음 생긴 박물관이래요. 백제와 신라 유물도 있어요.",
+   "en": "The museum was the first in eastern South Jeolla. It has Baekje and Silla artifacts too."
+  },
+  {
+   "rx": "70주년기념관",
+   "t": "70주년기념관 대공연장은 433석이래요. 공연 있는 날은 꽉 차요.",
+   "en": "The main hall in the 70th Anniversary Hall seats 433. It fills up on show nights."
+  },
+  {
+   "rx": "컨벤션관",
+   "t": "컨벤션관에서 큰 행사가 자주 열려요. 정장 입은 사람 보이면 그날이에요.",
+   "en": "Big events happen at the Convention Hall. If you see suits, that's the day."
+  },
+  {
+   "rx": "생명산업과학대학",
+   "t": "생명산업과학대학 온실 쪽은 겨울에도 초록이 보여요.",
+   "en": "By the life science college greenhouses, you see green even in winter."
+  },
+  {
+   "rx": "학생회관",
+   "t": "학생회관은 점심 줄이 길어요. 친구랑 수다 떨면 금방이에요.",
+   "en": "The Student Center lunch line is long. Chat with a friend and it flies by."
+  },
+  {
+   "rx": "대학본부",
+   "t": "대학본부예요. 장학금 서류 낼 때 꼭 한 번은 오게 돼요.",
+   "en": "That's the University Headquarters. You'll end up here at least once for scholarship forms."
+  },
+  {
+   "rx": "약학대학",
+   "t": "약학대학이에요. 실험 가운 입은 사람들이 바쁘게 지나가요.",
+   "en": "That's the College of Pharmacy. People in lab coats hurry past."
+  },
+  {
+   "rx": "공과대학",
+   "t": "공과대학 호관들이에요. 밤에도 실습실 불이 늦게까지 켜져 있곤 해요.",
+   "en": "The engineering halls. The lab lights often stay on late into the night."
+  },
+  {
+   "rx": "사범대학",
+   "t": "사범대학이에요. 모의 수업 연습하는 목소리가 복도까지 들려요.",
+   "en": "The College of Education. You can hear practice lessons echoing down the hall."
+  },
+  {
+   "rx": "인문예술대학",
+   "t": "인문예술대학이에요. 전시 포스터가 자주 바뀌어서 지나갈 때마다 새로워요.",
+   "en": "The College of Humanities and Arts. The exhibition posters change so often it feels new every time."
+  },
+  {
+   "rx": "체육관",
+   "t": "체육관이에요. 공 튀기는 소리가 밖까지 울려요.",
+   "en": "The gym. You can hear basketballs bouncing from outside."
+  },
+  {
+   "rx": "기초교육관",
+   "t": "기초교육관이에요. 신입생 때 교양 수업 들으러 제일 많이 오는 곳이죠.",
+   "en": "The Basic Education Hall. Freshmen end up here most for general education classes."
+  },
+  {
+   "rx": "산학협력관|창업보육센터",
+   "t": "산학협력관 쪽이에요. 학교에서 시작한 작은 회사들이 여기서 자라요.",
+   "en": "Around the industry collaboration building. Small startups born on campus grow up here."
+  },
+  {
+   "rx": "친환경농업센터|온실",
+   "t": "친환경 농업 연구하는 곳이에요. 농업학교로 시작한 학교라 이쪽이 뿌리 같아요.",
+   "en": "This is where eco-friendly farming is studied. The school began as an agricultural school, so this feels like its roots."
+  },
+  {
+   "rx": "도서관",
+   "t": "도서관 앞 광장이에요. 달마다 작은 행사가 열리고, 봄이면 정문부터 꽃길이 이어져요.",
+   "en": "The library plaza. A small event pops up every month, and in spring a flower path runs here from the main gate."
+  },
+  {
+   "rx": "학생식당",
+   "t": "학생식당이에요. 여름엔 동네 가게 돕는 휴무일도 있어서 그날은 북문 밥집으로 가요.",
+   "en": "The student cafeteria. In summer it takes days off to help local shops, so we head to the north gate eateries."
+  },
+  {
+   "rx": "학생생활관 관리동",
+   "t": "환영 지도에는 방 번호 대신 공용 공간과 산책길을 표시하면 좋겠어요.",
+   "en": "Let's mark shared spaces and walking routes on the welcome map, not room numbers."
+  },
+  {
+   "rx": "청운관",
+   "t": "안내문은 짧고 방향은 정확하게. 처음 오는 친구가 읽기 쉬운지 같이 확인해요.",
+   "en": "Short instructions, clear directions. Let's check whether a newcomer can follow them."
+  },
+  {
+   "rx": "학생회관",
+   "t": "지도 초안에서 쉼터 표시를 빼먹었네요. 길 찾는 사람에게 쉬는 자리도 필요하죠.",
+   "en": "We forgot the rest stops on our draft map. People finding their way need breaks too."
+  }
  ],
  "seasons": [
-  {"id": "start", "months": [3], "icon": "🌱", "t": "새 학기 시작", "en": "New semester begins", "hint": "기초교육관에서 교양 강의실 찾기", "hintEn": "Find your general education classroom in the Basic Education Hall", "rx": "기초교육관", "xp": 50, "say": "새 학기엔 정문 앞 '순천대학교' 정류장에서 내리는 얼굴이 다 새로워요.", "sayEn": "New semester: every face stepping off at the 'Sunchon National University' stop looks new."},
-  {"id": "museum", "months": [4, 5], "icon": "🏺", "t": "봄 박물관 나들이", "en": "Spring museum visit", "hint": "박물관 고고실 둘러보기", "hintEn": "Visit the archaeology room at the museum", "rx": "박물관", "xp": 60, "say": "학교 박물관이 전남 동부에서 처음 생긴 박물관이래요. 유물이 7천 점 넘게 있고요.", "sayEn": "The campus museum was the first museum in eastern Jeonnam. It has over seven thousand artifacts."},
-  {"id": "midterm", "months": [4, 10], "icon": "📝", "t": "중간고사 기간", "en": "Midterm exams", "hint": "생활관 들러 공부하는 친구 간식 챙겨 주기", "hintEn": "Bring snacks to a friend studying in the dorms", "kind": "dorm", "xp": 60, "say": "중간고사 주간엔 생활관 창문 불이 새벽까지 안 꺼져요.", "sayEn": "During midterms, the dorm windows stay lit until dawn."},
-  {"id": "fest", "months": [6], "icon": "🎉", "t": "향림대동제", "en": "Hyangnim Festival", "hint": "학생회관 앞 무대 쪽 가 보기", "hintEn": "Head to the stage by the Student Union", "rx": "학생회관", "xp": 70, "say": "향림대동제라 저녁 내내 노래가 들려요. 과제는 내일의 나에게 맡겨요.", "sayEn": "It's the Hyangnim Festival, so there's music all evening. Homework is tomorrow-me's problem."},
-  {"id": "final", "months": [6, 12], "icon": "📚", "t": "기말고사 기간", "en": "Final exams", "hint": "빈 강의실에서 마지막 정리하기", "hintEn": "Do a final review in an empty classroom", "kind": "lecture", "xp": 70, "say": "축제 끝나니 바로 기말이에요. 달력이 좀 너무하죠.", "sayEn": "The festival ends and finals start right away. The calendar is a bit much."},
-  {"id": "summer", "months": [7, 8], "icon": "🌿", "t": "여름 온실", "en": "Summer greenhouse", "hint": "생명산업과학대학 온실 들르기", "hintEn": "Drop by the life sciences greenhouse", "rx": "온실", "xp": 50, "say": "온실은 방학이 없대요. 식물들은 계속 자라니까요.", "sayEn": "The greenhouse never gets a break. The plants keep growing."},
-  {"id": "fall", "months": [9], "icon": "🍁", "t": "2학기 개강", "en": "Fall semester begins", "hint": "국제문화컨벤션관 행사 안내 보기", "hintEn": "Check the event board at the Convention Hall", "rx": "컨벤션관", "xp": 50, "say": "2학기는 행사가 많아서 컨벤션관 앞 안내판이 매주 바뀌어요.", "sayEn": "The fall semester is full of events, so the Convention Hall board changes every week."},
-  {"id": "concert", "months": [10, 11], "icon": "🎵", "t": "가을 공연 철", "en": "Autumn concert season", "hint": "70주년기념관 대공연장 들러 보기", "hintEn": "Stop by the main hall at the 70th Anniversary Hall", "rx": "70주년기념관", "xp": 50, "say": "대공연장이 433석이라 공연 날엔 일찍 가야 앞자리를 잡아요.", "sayEn": "The main hall seats 433, so on show nights you have to go early for a front seat."},
-  {"id": "winter", "months": [12, 1, 2], "icon": "❄️", "t": "겨울 방학", "en": "Winter break", "hint": "대학본부에서 다음 학기 서류 챙기기", "hintEn": "Sort out next semester's paperwork at University Headquarters", "kind": "admin", "xp": 50, "say": "방학인데 장학금 서류 마감은 꼬박꼬박 와요. 달력은 쉬지 않아요.", "sayEn": "It's break, but scholarship deadlines still show up on time. The calendar never rests."}
+  {
+   "id": "start",
+   "months": [
+    3
+   ],
+   "icon": "🌱",
+   "t": "새 학기 시작",
+   "en": "New semester begins",
+   "hint": "기초교육관에서 교양 강의실 찾기",
+   "hintEn": "Find your general education classroom in the Basic Education Hall",
+   "rx": "기초교육관",
+   "xp": 50,
+   "say": "새 학기엔 정문 앞 '순천대학교' 정류장에서 내리는 얼굴이 다 새로워요.",
+   "sayEn": "New semester: every face stepping off at the 'Sunchon National University' stop looks new."
+  },
+  {
+   "id": "museum",
+   "months": [
+    4,
+    5
+   ],
+   "icon": "🏺",
+   "t": "봄 박물관 나들이",
+   "en": "Spring museum visit",
+   "hint": "박물관 고고실 둘러보기",
+   "hintEn": "Visit the archaeology room at the museum",
+   "rx": "박물관",
+   "xp": 60,
+   "say": "학교 박물관이 전남 동부에서 처음 생긴 박물관이래요. 유물이 7천 점 넘게 있고요.",
+   "sayEn": "The campus museum was the first museum in eastern Jeonnam. It has over seven thousand artifacts."
+  },
+  {
+   "id": "midterm",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사 기간",
+   "en": "Midterm exams",
+   "hint": "생활관 들러 공부하는 친구 간식 챙겨 주기",
+   "hintEn": "Bring snacks to a friend studying in the dorms",
+   "kind": "dorm",
+   "xp": 60,
+   "say": "중간고사 주간엔 생활관 창문 불이 새벽까지 안 꺼져요.",
+   "sayEn": "During midterms, the dorm windows stay lit until dawn."
+  },
+  {
+   "id": "fest",
+   "months": [
+    6
+   ],
+   "icon": "🎉",
+   "t": "향림대동제",
+   "en": "Hyangnim Festival",
+   "hint": "학생회관 앞 무대 쪽 가 보기",
+   "hintEn": "Head to the stage by the Student Union",
+   "rx": "학생회관",
+   "xp": 70,
+   "say": "향림대동제라 저녁 내내 노래가 들려요. 과제는 내일의 나에게 맡겨요.",
+   "sayEn": "It's the Hyangnim Festival, so there's music all evening. Homework is tomorrow-me's problem."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사 기간",
+   "en": "Final exams",
+   "hint": "빈 강의실에서 마지막 정리하기",
+   "hintEn": "Do a final review in an empty classroom",
+   "kind": "lecture",
+   "xp": 70,
+   "say": "축제 끝나니 바로 기말이에요. 달력이 좀 너무하죠.",
+   "sayEn": "The festival ends and finals start right away. The calendar is a bit much."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "🌿",
+   "t": "여름 온실",
+   "en": "Summer greenhouse",
+   "hint": "생명산업과학대학 온실 들르기",
+   "hintEn": "Drop by the life sciences greenhouse",
+   "rx": "온실",
+   "xp": 50,
+   "say": "온실은 방학이 없대요. 식물들은 계속 자라니까요.",
+   "sayEn": "The greenhouse never gets a break. The plants keep growing."
+  },
+  {
+   "id": "fall",
+   "months": [
+    9
+   ],
+   "icon": "🍁",
+   "t": "2학기 개강",
+   "en": "Fall semester begins",
+   "hint": "국제문화컨벤션관 행사 안내 보기",
+   "hintEn": "Check the event board at the Convention Hall",
+   "rx": "컨벤션관",
+   "xp": 50,
+   "say": "2학기는 행사가 많아서 컨벤션관 앞 안내판이 매주 바뀌어요.",
+   "sayEn": "The fall semester is full of events, so the Convention Hall board changes every week."
+  },
+  {
+   "id": "concert",
+   "months": [
+    10,
+    11
+   ],
+   "icon": "🎵",
+   "t": "가을 공연 철",
+   "en": "Autumn concert season",
+   "hint": "70주년기념관 대공연장 들러 보기",
+   "hintEn": "Stop by the main hall at the 70th Anniversary Hall",
+   "rx": "70주년기념관",
+   "xp": 50,
+   "say": "대공연장이 433석이라 공연 날엔 일찍 가야 앞자리를 잡아요.",
+   "sayEn": "The main hall seats 433, so on show nights you have to go early for a front seat."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "icon": "❄️",
+   "t": "겨울 방학",
+   "en": "Winter break",
+   "hint": "대학본부에서 다음 학기 서류 챙기기",
+   "hintEn": "Sort out next semester's paperwork at University Headquarters",
+   "kind": "admin",
+   "xp": 50,
+   "say": "방학인데 장학금 서류 마감은 꼬박꼬박 와요. 달력은 쉬지 않아요.",
+   "sayEn": "It's break, but scholarship deadlines still show up on time. The calendar never rests."
+  }
  ],
- "fortune": {"lines": [{"t": "학생식당 치즈돈가스가 오늘 딱 한 접시 남아 있다.", "en": "There's exactly one cheese cutlet left at the cafeteria today."}, {"t": "향지연 벤치가 마침 비어 있다. 4년째 기다린 단골보다 먼저.", "en": "A bench at Hyangjiyeon is free, even before the four-year regulars get there."}, {"t": "점심 방송에서 내 신청곡이 흘러나온다.", "en": "Your request plays on the lunchtime campus radio."}, {"t": "매화가 일찍 피는 남쪽 학교답게 좋은 일도 한 걸음 먼저 온다.", "en": "Like the early plum blossoms down south, good things arrive a step early."}, {"t": "동천 둑길을 걸으면 막혔던 과제가 풀린다.", "en": "A walk along the Dongcheon embankment unknots your assignment."}, {"t": "정문 앞 순천대학교 정류장에 도착하자마자 버스가 온다.", "en": "The bus pulls up the moment you reach the stop outside the main gate."}], "items": [{"i": "🌸", "n": "매화 책갈피", "en": {"n": "Plum blossom bookmark"}}, {"i": "🪧", "n": "향림가요제 응원 피켓", "en": {"n": "Hyangnim song contest cheer sign"}}, {"i": "🌾", "n": "순천만 갈대 한 줄기", "en": {"n": "A reed from Suncheonman Bay"}}, {"i": "📻", "n": "점심 방송 신청곡 쪽지", "en": {"n": "A lunch radio song request"}}, {"i": "🦅", "n": "독수리 배지", "en": {"n": "Eagle pin"}}]}
+ "fortune": {
+  "lines": [
+   {
+    "t": "학생식당 치즈돈가스가 오늘 딱 한 접시 남아 있다.",
+    "en": "There's exactly one cheese cutlet left at the cafeteria today."
+   },
+   {
+    "t": "향지연 벤치가 마침 비어 있다. 4년째 기다린 단골보다 먼저.",
+    "en": "A bench at Hyangjiyeon is free, even before the four-year regulars get there."
+   },
+   {
+    "t": "점심 방송에서 내 신청곡이 흘러나온다.",
+    "en": "Your request plays on the lunchtime campus radio."
+   },
+   {
+    "t": "매화가 일찍 피는 남쪽 학교답게 좋은 일도 한 걸음 먼저 온다.",
+    "en": "Like the early plum blossoms down south, good things arrive a step early."
+   },
+   {
+    "t": "동천 둑길을 걸으면 막혔던 과제가 풀린다.",
+    "en": "A walk along the Dongcheon embankment unknots your assignment."
+   },
+   {
+    "t": "정문 앞 순천대학교 정류장에 도착하자마자 버스가 온다.",
+    "en": "The bus pulls up the moment you reach the stop outside the main gate."
+   }
+  ],
+  "items": [
+   {
+    "i": "🌸",
+    "n": "매화 책갈피",
+    "en": {
+     "n": "Plum blossom bookmark"
+    }
+   },
+   {
+    "i": "🪧",
+    "n": "향림가요제 응원 피켓",
+    "en": {
+     "n": "Hyangnim song contest cheer sign"
+    }
+   },
+   {
+    "i": "🌾",
+    "n": "순천만 갈대 한 줄기",
+    "en": {
+     "n": "A reed from Suncheonman Bay"
+    }
+   },
+   {
+    "i": "📻",
+    "n": "점심 방송 신청곡 쪽지",
+    "en": {
+     "n": "A lunch radio song request"
+    }
+   },
+   {
+    "i": "🦅",
+    "n": "독수리 배지",
+    "en": {
+     "n": "Eagle pin"
+    }
+   },
+   {
+    "i": "🗺️",
+    "n": "향림 환영 지도",
+    "en": {
+     "n": "Hyangnim welcome map"
+    }
+   }
+  ]
+ }
 }

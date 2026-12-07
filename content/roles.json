@@ -262,6 +262,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "welcomecrew",
+   "icon": "🗺️",
+   "n": "향림 환영 안내팀",
+   "d": "생활관 의견 수렴에서 영감을 얻은 창작 역할. 공개된 캠퍼스 길을 걸으며 모두를 위한 환영 지도를 만든다.",
+   "color": "#28765c",
+   "xp": 180,
+   "en": {
+    "n": "Hyangnim Welcome Crew",
+    "d": "A fictional role inspired by residence feedback. Walk public campus routes and design a welcome map for everyone."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 환영 안내 지도 받기",
+     "say": "새로 온 학생이 가장 먼저 볼 지도를 펼친다. 건물 이름과 쉬운 길을 함께 적어 보기로 한다.",
+     "en": {
+      "t": "Collect the welcome map at the gate",
+      "say": "You unfold the map a newcomer will see first. You decide to mark building names and easy routes."
+     }
+    },
+    {
+     "b": "학생생활관 관리동",
+     "t": "관리동 앞에서 모의 설문 정리(E)",
+     "say": "가상의 의견 카드에 조용한 공부 공간과 쉬운 안내 표지가 적혀 있다. 이름 대신 주제별로 묶는다.",
+     "en": {
+      "t": "Sort mock survey cards outside the dorm office (E)",
+      "say": "Fictional feedback cards ask for quiet study space and clearer signs. You group them by topic, not by name."
+     }
+    },
+    {
+     "b": "청운관",
+     "t": "청운관 앞에서 안내 문구 다듬기(E)",
+     "say": "친구가 번역 문장을 읽어 준다. 어려운 표현을 줄이고 방향을 더 명확히 한다.",
+     "en": {
+      "t": "Refine the signs outside Cheongun Hall (E)",
+      "say": "A friend reads your translated draft. You simplify the wording and make the directions clearer."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "향지연에서 환영 산책 지도 점검",
+     "say": "벤치에서 쉬는 자리도 지도에 넣는다. 가장 짧은 길보다 함께 걷기 편한 길을 고른다.",
+     "en": {
+      "t": "Review the welcome walk at Hyangjiyeon Pond",
+      "say": "You mark a bench for rest breaks. You choose a comfortable route together rather than the shortest one."
+     }
+    },
+    {
+     "b": "학생회관",
+     "t": "학생회관 앞에서 모의 안내 발표(E)",
+     "say": "처음 캠퍼스에 온 가상의 동료가 지도를 보고 길을 설명한다. 이제 환영 안내 초안이 완성됐다!",
+     "en": {
+      "t": "Present the mock welcome guide outside the Student Center (E)",
+      "say": "A fictional newcomer uses your map to explain the route. Your welcome guide draft is complete!"
+     }
+    }
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "ref_prefix": "^\\s*([A-Z]\\d+(?:-\\d+)?)\\s+",
+ "ref_prefix": "^\\s*([A-Z]\\d+(?:-\\d+)?)\\s+",
  "school": "국립순천대학교",
  "school_en": "Sunchon National University",
  "name": "국립순천대학교 순천캠퍼스",
@@ -145,7 +145,9 @@
    "en": "Eco-friendly Agriculture Center"
   },
   "국립순천대학교 박물관": {
-   "en": "University Museum"
+   "en": "University Museum",
+   "fl": 3,
+   "h": 12.6
   },
   "컨벤션관": {
    "en": "Convention Hall"
